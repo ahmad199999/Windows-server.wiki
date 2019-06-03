@@ -1,2 +1,9 @@
 Welcome to the Windows-server wiki!
 Installation av Server i Hyper v.
+Först Jag installerade Hyper v för kunna köra Windows server 2016 i Hyper v.
+Installation av Windows server 2016. 
+Generation: generation 1.
+Ram minne: 2000 MB.
+Nätverk: Default Switch.
+Lagringskapacitet: 40 GB.
+Operativsystem: Windows server 2016 Standard(Skrivbordsmiljö).
