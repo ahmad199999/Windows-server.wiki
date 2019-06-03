@@ -7,3 +7,7 @@ Ram minne: 2000 MB.
 Nätverk: Default Switch.
 Lagringskapacitet: 40 GB.
 Operativsystem: Windows server 2016 Standard(Skrivbordsmiljö).
+Användarnamn: Administratör.
+Lösenord: Admin@77_23.
+Installerade AD server i Serverhanteraren.
+Döman: Viktor.Linja.
