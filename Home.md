@@ -10,4 +10,7 @@ Operativsystem: Windows server 2016 Standard(Skrivbordsmiljö).
 Användarnamn: Administratör.
 Lösenord: Admin@77_23.
 Installerade AD server i Serverhanteraren.
+Installationstyp: Rollbaserad eller Funktionsbaserad installation.
 Döman: Viktor.Linja.
+Under Viktor.linja: skapade fyra OU.
+OU: Varje OU har sina användare. 
